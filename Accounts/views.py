@@ -16,7 +16,7 @@ def create_account(request):
         form = SignUpForm(request.POST)
   
         if form.is_valid():
-
+            
             form.save()
             return redirect('login')
           
